@@ -104,6 +104,26 @@ El script genera los siguientes resultados en `/resultados`:
 
 ---
 
+## Resultados Obtenidos
+
+Ejecución sobre el dataset `sales_sample_2024.csv` (366 registros, año 2024):
+
+| Indicador | Valor |
+|---|---|
+| Ventas totales | $1,812,114 |
+| Promedio diario | $4,951.13 |
+| Venta máxima | $8,960 (20/03/2024) |
+| Venta mínima | $1,003 (21/04/2024) |
+| Mes con mayor facturación | Septiembre ($173,024) |
+| Mes con menor facturación | Octubre ($127,380) |
+
+Los gráficos generados se encuentran en `/resultados`:
+- `evolucion_ventas.png` — evolución mensual con mes pico resaltado
+- `distribucion_ventas_diarias.png` — histograma de frecuencia de montos diarios
+- `resumen_indicadores.txt` — exportación en texto plano de todos los indicadores
+
+---
+
 ## Trazabilidad con Jira
 
 Los commits siguen el formato de Conventional Commits vinculados al proyecto Jira `OETPGIT`:
