@@ -1,0 +1,7 @@
+# Los archivos generados por el script se guardan aquí:
+# - evolucion_ventas.png
+# - distribucion_ventas_diarias.png
+# - resumen_indicadores.txt
+#
+# Esta carpeta está en .gitignore para no versionar outputs binarios/generados.
+# Ejecutá scripts/analisis_ventas.py para regenerarlos.
